@@ -2,7 +2,7 @@
 # Standard Import tool Plugin mapping configuration description
 
 ## Easiest Option
-If the classifier names specified in your inventory data exactly match the ecological, administrative, species, disturbance type names specified in your archive index.  Use the `"initialize_mapping": true` setting.  Mapping dictionaries can then be completely omitted from your configuration. However, the mapping_mode, admin_classifier, eco_classifier, and species_classifier names must still be defined. In this case the mapping will require the presence of 3 classifiers at a minimum. 
+If the classifier names specified in your inventory data exactly match the ecological, administrative, species, disturbance type names specified in your archive index then use the `"initialize_mapping": true` setting.  Mapping dictionaries can then be completely omitted from your configuration. However, the mapping_mode, admin_classifier, eco_classifier, and species_classifier names must still be defined. In this case the mapping will require the presence of 3 classifiers at a minimum. 
 
 For the example below they are "admin", "eco", "species", but these need to reflect the corresponding classifier names in your inventory data.
 
