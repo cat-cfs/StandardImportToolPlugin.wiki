@@ -1,16 +1,20 @@
 
 # Standard Import tool Plugin mapping configuration description
 
+This describes the "mapping_config" section of the json format configuration file used by the StandardImportToolPlugin command line tool.  An example of this is the [tutorial6.json](https://github.com/cat-cfs/StandardImportToolPlugin/blob/master/tutorial6.json#L13) config.
+
 ## Easiest Option
 If the classifier names specified in your inventory data exactly match the ecological, administrative, species, disturbance type names specified in your archive index then use the `"initialize_mapping": true` setting.  Mapping dictionaries can then be completely omitted from your configuration. However, the mapping_mode, admin_classifier, eco_classifier, and species_classifier names must still be defined. In this case the mapping will require the presence of 3 classifiers at a minimum. 
 
 For the example below they are "admin", "eco", "species", but these need to reflect the corresponding classifier names in your inventory data.
 
 **For this to work**
-1. The named values in the "admin" column must exactly match names in the archive index table tblAdminBoundaryDefault
+1. The named values in the "admin" column must exactly match names in the archive index table tblAdminBoundaryDefault (applies to inventory
 1. The named values in the "eco" column must exactly match names in the archive index table tblEcoBoundaryDefault
-1. The combinations of values in "admin" and "eco" columns must be present in the archive index table tblSpuDefault
+1. The combinations of values in "admin" and "eco" columns must be present in the archive index table tblSPUDefault when SeperateAdminEcoClassifiers mode is used 
 1. The named values in the "species" column must exactly match names in the archive index table tblSpeciesTypeDefault
+1. The disturbance types found in SIT formatted transitions and SIT formatted disturbance events must exactly match disturbance type names found in tblDisturbanceTypeDefault
+1. When a non-forest classifier defined non-forest classifier values must exactly match the names defined in the archive index table "tblAfforestationPreTypeDefault" or the special classifier "Forest Only"
 
 ### Example:
 ```json
