@@ -3,7 +3,7 @@
 
 This describes the "mapping_config" section of the json format configuration file used by the StandardImportToolPlugin command line tool.  An example of this is the [tutorial6.json](https://github.com/cat-cfs/StandardImportToolPlugin/blob/master/Examples/tutorial6.json#L13) config.
 
-## Easiest Option
+## Automapping Option
 If the classifier names specified in your inventory data exactly match the ecological, administrative, species, disturbance type names specified in your archive index then use the `"initialize_mapping": true` setting.  Mapping dictionaries can then be completely omitted from your configuration. However, the mapping_mode, admin_classifier, eco_classifier, and species_classifier names must still be defined. In this case the mapping will require the presence of 3 classifiers at a minimum. 
 
 For the example below they are "admin", "eco", "species", but these need to reflect the corresponding classifier names in your inventory data.
